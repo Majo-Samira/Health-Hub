@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For page transitions and scroll animations"
+  "recharts": "For dashboard analytics charts and data visualization"
+  "date-fns": "For human-readable date formatting"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For conditional class name merging"
+  "react-hook-form": "For form state management"
+  "@hookform/resolvers": "For zod validation with react-hook-form"
+
+images:
+  - path: "artifacts/medicore/public/images/hero-medical.png"
+    description: "Modern diverse team of smiling doctors and nurses in a bright, clean, high-tech hospital corridor, cinematic lighting, professional medical photography"
+    aspect_ratio: "16:9"
+  - path: "artifacts/medicore/public/images/abstract-bg.png"
+    description: "Abstract soft gradient background in medical blue and clean white with subtle geometric shapes, clean, modern, sterile, soothing"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated Orval React Query hooks from @workspace/api-client-react
+  - Auth is handled via cookie-based sessions, hydrating user state on load via /api/auth/me

@@ -1,0 +1,40 @@
+
+> @workspace/api-server@0.0.0 dev C:\Users\ghisl\Desktop\Health-Hub\artifacts\api-server
+> pnpm run build && node --enable-source-maps ./dist/index.mjs
+
+
+> @workspace/api-server@0.0.0 build C:\Users\ghisl\Desktop\Health-Hub\artifacts\api-server
+> node ./build.mjs
+
+[02:48:46.287] [32mINFO[39m (15908): [36mServer listening[39m
+    [35mport[39m: 3002
+[02:48:50.830] [32mINFO[39m (15908): [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": 1,
+      "method": "POST",
+      "url": "/api/auth/login"
+    }
+    [35mres[39m: {
+      "statusCode": 200
+    }
+    [35mresponseTime[39m: 172
+[02:48:51.001] [32mINFO[39m (15908): [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": 2,
+      "method": "POST",
+      "url": "/api/auth/register"
+    }
+    [35mres[39m: {
+      "statusCode": 201
+    }
+    [35mresponseTime[39m: 124
+[02:49:37.741] [32mINFO[39m (15908): [36mrequest completed[39m
+    [35mreq[39m: {
+      "id": 3,
+      "method": "GET",
+      "url": "/api/auth/me"
+    }
+    [35mres[39m: {
+      "statusCode": 401
+    }
+    [35mresponseTime[39m: 4

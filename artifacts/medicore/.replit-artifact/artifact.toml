@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "MediCore - Hospital Management System"
+version = "1.0.0"
+id = "artifacts/medicore"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23826
+
+[services.development]
+run = "pnpm --filter @workspace/medicore run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/medicore", "run", "build" ]
+publicDir = "artifacts/medicore/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23826"
+BASE_PATH = "/"

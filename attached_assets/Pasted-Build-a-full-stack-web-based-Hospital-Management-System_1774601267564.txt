@@ -1,0 +1,281 @@
+Build a full-stack web-based Hospital Management System from scratch with a modern, clean, and professional interface. The application must be responsive on desktop, tablet, and mobile.
+
+The system should support four user roles:
+1. Admin
+2. Doctor
+3. Receptionist
+4. Patient
+
+The goal of the system is to centralize hospital operations, reduce manual record-keeping, improve appointment handling, manage prescriptions and billing, and provide role-based access to hospital data.
+
+GENERAL REQUIREMENTS
+- Build the app as a complete web application
+- Use a relational database
+- Use secure authentication
+- Use role-based access control
+- Store passwords securely
+- Prevent duplicate email registration
+- Validate all forms properly
+- Use search, filters, and pagination on major tables
+- Use clear dashboard summaries for each role
+- Use a clean hospital-themed UI with professional colors, cards, tables, modals, and forms
+- Make the UI intuitive and easy to use
+- Create the database schema first before generating all pages
+- Generate sample seed data for testing
+
+ROLES AND ACCESS
+
+1. Admin
+The admin should be able to:
+- Log in securely
+- View an overview dashboard
+- Manage all doctors
+- Manage all patients
+- Manage all receptionists
+- View and manage all appointments
+- View and manage all prescriptions
+- View and manage all bills/payments
+- View all contact/inquiry messages
+- View reports and summary statistics
+
+2. Doctor
+The doctor should be able to:
+- Log in securely
+- View personal dashboard
+- View assigned appointments
+- Approve, reject, or complete appointments
+- View patient details for appointments assigned to them
+- Create and manage prescriptions linked to appointments
+- View prescription history
+- View billing summary for consultations handled
+
+3. Receptionist
+The receptionist should be able to:
+- Log in securely
+- Register new patients
+- Manage patient basic records
+- Book appointments for patients
+- View and update appointment schedules
+- Create bills for completed consultations
+- Record payments
+- Print or download receipts
+- View patient payment history
+
+4. Patient
+The patient should be able to:
+- Register and log in securely
+- View personal dashboard
+- Update basic profile details
+- Book appointments with doctors
+- View appointment status
+- View prescription history
+- View billing and payment history
+- Download or print receipts if available
+
+CORE MODULES
+
+1. Authentication Module
+- Registration for patients
+- Secure login for all roles
+- Logout functionality
+- Forgot password or reset password flow if possible
+- Role-based redirection after login
+
+2. User Management Module
+- Admin can create, edit, deactivate, and view doctors and receptionists
+- Admin can view and manage patient accounts
+- Each user record should include status such as active or inactive
+
+3. Patient Management Module
+Each patient should have:
+- Patient ID
+- Full name
+- Gender
+- Date of birth
+- Phone number
+- Email
+- Address
+- Emergency contact
+- Blood group if possible
+- Registration date
+- Account status
+
+4. Doctor Management Module
+Each doctor should have:
+- Doctor ID
+- Full name
+- Email
+- Phone number
+- Specialization
+- Qualification
+- Consultation fee
+- Availability status
+- Account status
+
+5. Appointment Management Module
+Appointments should include:
+- Appointment ID
+- Patient
+- Doctor
+- Specialization
+- Appointment date
+- Appointment time
+- Reason for visit
+- Status
+
+Appointment statuses must be:
+- Pending
+- Approved
+- Rejected
+- Completed
+- Cancelled
+
+Appointment workflow:
+- A patient or receptionist books an appointment
+- The appointment is initially marked as Pending
+- The doctor can approve or reject it
+- After consultation, the doctor can mark it as Completed
+- Patients can view their appointment history and status
+
+6. Prescription Module
+Prescriptions must be linked to appointments and include:
+- Prescription ID
+- Appointment ID
+- Patient name
+- Doctor name
+- Diagnosis
+- Symptoms
+- Medicines prescribed
+- Dosage
+- Frequency
+- Duration
+- Additional notes
+- Prescription date
+
+Doctors should be able to create and view prescriptions for their completed or approved consultations.
+Patients should be able to view their prescription history.
+
+7. Billing and Payment Module
+Bills should include:
+- Bill ID
+- Appointment ID
+- Patient
+- Doctor
+- Consultation fee
+- Additional charges
+- Medicine charges if applicable
+- Test charges if applicable
+- Total amount
+- Amount paid
+- Balance
+- Payment status
+- Payment date
+- Receipt number
+
+Payment statuses should include:
+- Unpaid
+- Partially Paid
+- Paid
+
+Receptionists and admins should be able to:
+- Create bills
+- Record payments
+- Update payment status
+- Generate printable receipts
+- View billing history
+
+Patients should be able to view their bills and receipt history.
+
+8. Dashboard Module
+Create separate dashboards for each role.
+
+Admin dashboard should show:
+- Total doctors
+- Total patients
+- Total receptionists
+- Total appointments
+- Pending appointments
+- Completed appointments
+- Total prescriptions
+- Total revenue summary
+- Recent activity list
+
+Doctor dashboard should show:
+- My appointments today
+- Pending appointments
+- Completed consultations
+- Recent prescriptions
+- Quick actions
+
+Receptionist dashboard should show:
+- Patients registered today
+- Appointments booked today
+- Pending bills
+- Payments received
+- Quick actions
+
+Patient dashboard should show:
+- Upcoming appointments
+- Appointment history
+- Latest prescription
+- Outstanding bills
+- Personal profile summary
+
+9. Reports Module
+Create a reports section for admin with filters and summaries such as:
+- Appointments by date range
+- Revenue by date range
+- Doctors by specialization
+- Patient registrations by period
+- Payment status reports
+
+10. Contact or Inquiry Module
+Create a simple contact/inquiry form where users can submit questions or issues.
+Admin should be able to view submitted messages.
+
+DATABASE DESIGN
+Create a relational schema with properly linked tables.
+Suggested main tables:
+- users
+- patients
+- doctors
+- receptionists
+- appointments
+- prescriptions
+- bills
+- payments
+- contact_messages
+- specializations
+
+Use proper foreign keys and relationships.
+Avoid duplicate records.
+Use timestamps such as created_at and updated_at.
+
+UI/UX REQUIREMENTS
+- Use a clean hospital administration style
+- Add a landing page with hero section, features, services, and calls to action
+- Add separate login/register pages
+- Use sidebar navigation for dashboards
+- Use cards, responsive tables, status badges, and modal forms
+- Use confirmation dialogs for delete or status-change actions
+- Use charts on admin dashboard if possible
+- Use toast or alert messages for success and error feedback
+
+TECHNICAL BEHAVIOR
+- Build the app with a clear structure
+- Separate UI, logic, and data handling as much as possible
+- Enforce role-based route protection
+- Ensure that users can only access data allowed for their role
+- Add sample demo data for admin, doctor, receptionist, and patient accounts
+- Make the generated code clean and easy to extend
+
+START BY DOING THESE IN ORDER
+1. Design the database schema
+2. Define the role-based access logic
+3. Generate the landing page and authentication pages
+4. Generate dashboards for all roles
+5. Generate CRUD pages for doctors, patients, appointments, prescriptions, and billing
+6. Add reporting and receipt functionality
+7. Polish the UI and responsiveness
+
+Also create a professional project name and use that as the branding in the interface.
